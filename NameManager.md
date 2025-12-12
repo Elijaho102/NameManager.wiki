@@ -1,10 +1,9 @@
-![alt]((https://medium.com/beehive-software/what-is-coding-ffc6241ed49f))**### Welcome to the Name Manager project!**
+**### Welcome to the Name Manager project!**
 This application is a Java-based console program designed to store, sort, search, and compare names across different data structures. It was developed as part of a learning exploration into algorithms, data structures, and performance analysis.
-
+![coding](https://github.com/user-attachments/assets/9b4b5d70-0432-4e38-b4c5-2a306ee1fd59)
 The project demonstrates:
 
-How different collections behave (ArrayList, HashSet, TreeSet)
-
+How different collections behave (ArrayList, HashSet, TreeSet)![alt](url)
 The performance of multiple sorting algorithms
 
 Linear vs. binary search speed
@@ -18,6 +17,8 @@ This wiki documents the application, explains the design decisions, and reflects
 The Name Manager provides a menu-driven interface allowing users to:
 
 **# Add Names**
+![coding](https://github.com/user-attachments/assets/9b4b5d70-0432-4e38-b4c5-2a306ee1fd59)
+
 
 Names are added to all three structures:
 
