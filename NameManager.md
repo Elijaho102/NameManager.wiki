@@ -17,8 +17,7 @@ This wiki documents the application, explains the design decisions, and reflects
 The Name Manager provides a menu-driven interface allowing users to:
 
 **# Add Names**
-![coding](https://github.com/user-attachments/assets/9b4b5d70-0432-4e38-b4c5-2a306ee1fd59)
-
+<img width="305" height="18" alt="image" src="https://github.com/user-attachments/assets/fcdd51ab-c87d-4bcc-96ae-729957e461c1" />
 
 Names are added to all three structures:
 
