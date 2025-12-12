@@ -28,10 +28,12 @@ HashSet<String>
 TreeSet<String> (case-insensitive sorted set)
 
 **# View Names**
+<img width="305" height="18" alt="image" src="https://github.com/user-attachments/assets/6b5e023e-4e6a-4b75-bd78-8912dac7f2fd" />
 
 Displays all names in the ArrayList in insertion order.
 
 **# Sort Names**
+<img width="303" height="17" alt="image" src="https://github.com/user-attachments/assets/01e09381-647b-4327-932e-83bdd9180e4e" />
 
 Users may choose between:
 
@@ -44,6 +46,7 @@ Java’s Built-in Timsort (O(n log n))
 Timing results are shown in nanoseconds.
 
 **# Search Names**
+<img width="311" height="14" alt="image" src="https://github.com/user-attachments/assets/82dcd11d-0911-46f9-b0a4-d33d46d7c610" />
 
 Performs:
 
